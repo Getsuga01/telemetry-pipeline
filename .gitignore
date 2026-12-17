@@ -1,0 +1,39 @@
+# Build artifacts
+bin/
+*.exe
+*.test
+
+# Dependencies
+vendor/
+
+# Coverage
+coverage.out
+coverage.html
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# Generated files
+docs/adr/*.md.bak
+
+# Temporary files
+tmp/
+temp/
